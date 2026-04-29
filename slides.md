@@ -9,4 +9,7 @@ style: |
   section {
     font-family: 'Inter', 'Noto Sans KR', sans-serif;
   }
+  h1 {
+    color: #004a99;
+  }
 ... (중략) ...
